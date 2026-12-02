@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Naprawa sterowników ładowarek i wózków z napędem hydrostatycznym | Susmic Mrągowo</title>
+<meta name="description" content="Regeneracja sterowników jazdy w ładowarkach i wózkach widłowych z napędem hydrostatycznym: Merlo, Bobcat, Sambron, Matbro, JCB i inne. Gwarancja 2 lata, dojazd w całej Polsce. Mariusz Grochowski, tel. 502 903 110.">
+<link rel="canonical" href="https://susmic.pl/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#111418">
+<meta property="og:title" content="Susmic - naprawa sterowników maszyn budowlanych i rolniczych">
+<meta property="og:description" content="Sterowniki napędu hydrostatycznego, joysticki, instalacje elektryczne. Gwarancja 2 lata, serwis dożywotni.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<link rel="preload" as="image" type="image/webp" media="(min-width: 700px)" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" imagesizes="max(100vw, 133vh)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="(max-width: 699px)" href="img/hero-m-720.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-720.webp 720w, img/hero-m-1080.webp 1080w" imagesizes="max(100vw, 50vh)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/saira-rdzen.woff2" crossorigin>
+<style>
+@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B2,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--ink:#111418;--grafit:#1A1F24;--szary:#EEF1F4;--linia:#D5DBE1;--tekst:#2B3138;--blady:#5A636D;--led:#1FC35B;--led-c:#0A7A36;--bursztyn:#F5A524;--h:"Saira",system-ui,sans-serif;--b:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tekst);font:16px/1.65 var(--b);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--h);color:var(--ink);line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4.2vw,46px);font-weight:700}
+h3{font-size:21px;font-weight:650}
+p{margin:0 0 1em}
+.wrap{width:min(1200px,100% - 32px);margin:0 auto}
+.sek{padding:clamp(64px,9vw,112px) 0}
+.szara{background:var(--szary)}
+.wstep{max-width:640px;color:var(--blady);font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:6px;font:700 16px/1 var(--b);text-decoration:none;border:2px solid transparent;transition:background .2s,border-color .2s,color .2s}
+.btn-led{background:var(--led);color:var(--ink)}
+.btn-led:hover{background:#3BD873}
+.btn-obrys{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-obrys:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-ciemny{background:var(--ink);color:#fff}
+.btn-ciemny:hover{background:#262c33}
+.btn svg{width:18px;height:18px;flex:none}
+/* diody - motyw z przodu sterownika */
+.diody{display:inline-flex;gap:5px;align-items:center}
+.diody i{width:8px;height:8px;border-radius:50%;background:#3a424b;display:block}
+.diody i:first-child{background:var(--led);box-shadow:0 0 0 3px rgba(31,195,91,.18)}
+.diody i:nth-child(2){background:var(--bursztyn)}
+/* naglowek */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .25s,box-shadow .25s}
+.top.solid{background:var(--ink);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.top-in{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.logo svg{width:120px;height:34px;flex:none}
+.logo small{display:block;font-size:12px;line-height:1.25;color:rgba(255,255,255,.72);max-width:150px}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;opacity:.9}
+.nav a:hover{opacity:1}
+.nav .tel{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1.5px solid rgba(255,255,255,.55);border-radius:6px;opacity:1}
+.nav .tel:hover{border-color:var(--led)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;padding:10px;cursor:pointer}
+.burger i{display:block;height:2px;background:#fff;margin:5px 0;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] i:nth-child(2){opacity:0}
+.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:var(--ink);overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:50% 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,14,.93) 0%,rgba(10,12,14,.84) 36%,rgba(10,12,14,.4) 60%,rgba(10,12,14,0) 82%),linear-gradient(0deg,rgba(10,12,14,.55) 0%,rgba(10,12,14,0) 40%),linear-gradient(180deg,rgba(10,12,14,.6) 0%,rgba(10,12,14,0) 120px)}
+.hero-in{position:relative;z-index:2;padding:120px 0 72px;width:min(1200px,100% - 32px);margin:0 auto}
+.hero-tresc{max-width:600px}
+.miejsce{display:flex;align-items:center;gap:10px;font-size:15px;color:rgba(255,255,255,.85);margin:0 0 18px}
+.hero h1{color:#fff;font-size:clamp(34px,4.3vw,58px);font-weight:700;margin:0 0 18px;max-width:560px}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);color:rgba(255,255,255,.9);max-width:540px;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* pasek diod */
+.pasek{background:var(--ink);color:#fff;border-top:1px solid rgba(255,255,255,.07)}
+.pasek ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 28px}
+.pasek li{display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px;line-height:1.35}
+.pasek li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--led);box-shadow:0 0 0 4px rgba(31,195,91,.16);flex:none}
+/* naprawy */
+.naprawy{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:44px}
+.naprawa{display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:start;padding-top:28px;border-top:1px solid var(--linia)}
+.naprawa img{width:200px;height:150px;object-fit:cover;border-radius:4px}
+.naprawa h3{margin-bottom:8px}
+.naprawa p{color:var(--blady);margin:0;font-size:15.5px}
+/* marki */
+.marki{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 0;padding:0;list-style:none}
+.marki li{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--linia);border-radius:4px;padding:10px 16px 10px 10px;font:600 18px/1 var(--h);color:var(--ink)}
+.marki li span{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 5px;border:1.5px solid var(--ink);border-radius:3px;font:700 12px/1 var(--b)}
+.marki-dop{margin-top:22px;color:var(--blady)}
+/* dwie drogi - ciemna */
+.ciemna{background:var(--grafit);color:#C9D0D7}
+.ciemna h2,.ciemna h3{color:#fff}
+.drogi{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.drogi figure{margin:0}
+.drogi figure img{width:100%;border-radius:4px}
+.drogi figcaption{font-size:13px;color:#8C96A0;margin-top:10px}
+.kroki{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:26px}
+.kroki li{display:grid;grid-template-columns:44px 1fr;gap:16px}
+.pin{display:grid;place-items:center;width:44px;height:44px;border:2px solid var(--led);border-radius:4px;color:var(--led);font:700 17px/1 var(--h)}
+.kroki h3{margin:2px 0 6px;font-size:20px}
+.kroki p{margin:0;font-size:15.5px}
+.adres{display:inline-block;margin-top:10px;padding:12px 16px;background:rgba(255,255,255,.06);border-left:3px solid var(--led);color:#fff;font-weight:600;line-height:1.5}
+/* galeria */
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 16px 18px;margin:36px calc(50% - 50vw) 0;scrollbar-width:thin;cursor:grab;-webkit-overflow-scrolling:touch}
+.rail:active{cursor:grabbing}
+.rail img{flex:none;height:min(340px,62vw);width:auto;scroll-snap-align:center;border-radius:4px;user-select:none;-webkit-user-drag:none}
+.rail::before,.rail::after{content:"";flex:0 0 max(0px,calc(50vw - 616px))}
+.przesun{display:flex;align-items:center;gap:8px;color:var(--blady);font-size:14px;margin-top:4px}
+/* uslugi */
+.uslugi{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(28px,5vw,64px);align-items:start}
+.lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--linia)}
+.lista li{display:flex;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--linia)}
+.lista b{font-family:var(--h);font-size:19px;color:var(--ink);font-weight:650;min-width:190px}
+.lista span{color:var(--blady)}
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px)}
+.dane{display:grid;gap:18px;margin:26px 0 28px}
+.dane a,.dane div{display:block;text-decoration:none}
+.dane small{display:block;color:var(--blady);font-size:13.5px}
+.dane strong{font:650 22px/1.3 var(--h);color:var(--ink)}
+.dane .duzy strong{font-size:30px}
+.mapa{aspect-ratio:16/10;background:var(--szary);border-radius:4px;overflow:hidden}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+form{background:var(--szary);padding:clamp(22px,3vw,34px);border-radius:6px;display:grid;gap:16px;align-content:start;align-self:start}
+label{display:grid;gap:6px;font-weight:600;font-size:14.5px;color:var(--ink)}
+input,textarea{font:16px/1.4 var(--b);padding:13px 14px;border:1.5px solid var(--linia);border-radius:5px;background:#fff;color:var(--ink);width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--led-c);box-shadow:0 0 0 3px rgba(10,122,54,.15)}
+textarea{min-height:120px;resize:vertical}
+.zgoda{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:13.5px;color:var(--blady)}
+.zgoda input{width:20px;height:20px;margin-top:2px;flex:none}
+.msg{background:#E3F7EA;color:#0B5A2A;padding:12px 14px;border-radius:5px;font-weight:600}
+/* stopka */
+footer{background:var(--ink);color:#A3ADB7;padding:56px 0 calc(28px + env(safe-area-inset-bottom));font-size:14.5px}
+.stopka{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px 40px}
+footer h3{color:#fff;font-size:17px;margin-bottom:10px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer p{margin:0 0 6px}
+.dol{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:13px}
+/* pasek CTA na telefonie - dopiero po przewinieciu za hero */
+.dock{display:none}
+@media (max-width:980px){
+ .pasek ul{grid-template-columns:repeat(2,1fr)}
+ .naprawy{grid-template-columns:1fr}
+ .drogi,.uslugi,.kontakt{grid-template-columns:1fr}
+ .stopka{grid-template-columns:1fr 1fr}
+ .stopka>div:first-child{grid-column:1/-1}
+}
+@media (max-width:860px){
+ .burger{display:block}
+ .nav{position:fixed;inset:68px 0 0;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:12px 16px 32px;transform:translateX(100%);transition:transform .25s;visibility:hidden}
+ .nav.open{transform:none;visibility:visible}
+ .nav a{font-size:20px;padding:16px 4px;border-bottom:1px solid rgba(255,255,255,.08)}
+ .nav .tel{margin-top:20px;justify-content:center;border-color:var(--led);font-size:18px}
+}
+@media (max-width:699px){
+ .top-in{height:60px}
+ .logo small{display:none}
+ .nav{inset:60px 0 0}
+ .hero picture img{object-position:50% 40%}
+ .hero::after{background:linear-gradient(0deg,rgba(10,12,14,.96) 0%,rgba(10,12,14,.9) 38%,rgba(10,12,14,.55) 56%,rgba(10,12,14,0) 76%),linear-gradient(180deg,rgba(10,12,14,.55) 0%,rgba(10,12,14,0) 18%)}
+ .hero-in{padding:90px 0 26px}
+ .miejsce{font-size:13.5px;margin-bottom:12px}
+ .hero h1{font-size:clamp(28px,8.2vw,34px);margin-bottom:12px}
+ .hero p.lead{font-size:15.5px;margin-bottom:24px}
+ .cta{display:grid;grid-template-columns:1fr;gap:10px}
+ .btn{min-height:50px}
+ .pasek ul{gap:14px 16px;padding:20px 0}
+ .pasek li{font-size:14px}
+ .naprawa{grid-template-columns:1fr;gap:14px}
+ .naprawa img{width:100%;height:auto;aspect-ratio:4/3}
+ .lista li{flex-direction:column;gap:4px}
+ .lista b{min-width:0}
+ .stopka{grid-template-columns:1fr 1fr;gap:24px 20px}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--ink);box-shadow:0 -1px 0 rgba(255,255,255,.08);transform:translateY(100%);transition:transform .3s ease}
+ .dock.on{transform:none}
+ .dock .btn{min-height:46px;font-size:15px}
+ footer{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+}
+@media (max-height:700px) and (max-width:699px){
+ .hero-in{padding-top:76px}
+ .hero h1{font-size:27px}
+ .hero p.lead{font-size:15px;line-height:1.5;margin-bottom:24px}
+ .miejsce{margin-bottom:10px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dock,.nav,.top{transition:none}}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Susmic Mariusz Grochowski","description":"Naprawa sterowników maszyn budowlanych i rolniczych: sterowniki napędu hydrostatycznego w ładowarkach i wózkach widłowych, joysticki proporcjonalne, instalacje elektryczne.","url":"https://susmic.pl/","logo":"https://susmic.pl/favicon.svg","image":"https://susmic.pl/img/sterownik-960.webp","telephone":"+48502903110","email":"mariuszgrochowski3@wp.pl","areaServed":"PL","address":{"@type":"PostalAddress","streetAddress":"Nowy Probark 13","postalCode":"11-700","addressLocality":"Mrągowo","addressCountry":"PL"},"geo":{"@type":"GeoCoordinates","latitude":53.8413,"longitude":21.3683}}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24"><path d="M6.6 3.5h3l1.4 4.2-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4.2 1.4v3c0 1-.8 1.9-1.9 1.9C10.3 19.3 4.7 13.7 4.7 5.4c0-1.1.8-1.9 1.9-1.9Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><path d="M3.5 6h17v12h-17zM3.5 6.5l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+ <symbol id="paczka" viewBox="0 0 24 24"><path d="M4 7.5 12 4l8 3.5v9L12 20l-8-3.5zM4 7.5l8 3.5 8-3.5M12 11v9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+ <symbol id="znak" viewBox="0 0 120 34"><rect x="1" y="1" width="118" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="23.5" font-family="Saira,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1.2" fill="currentColor">SUSMIC</text><circle cx="90" cy="17" r="3.4" fill="#1FC35B"/><circle cx="99.5" cy="17" r="3.4" fill="#F5A524"/><circle cx="109" cy="17" r="3.4" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+</svg>
+
+<header class="top" id="top">
+ <div class="wrap top-in">
+  <a class="logo" href="./" aria-label="Susmic - strona główna">
+   <svg aria-hidden="true"><use href="#znak"/></svg>
+   <small>Naprawa sterowników maszyn budowlanych i rolniczych</small>
+  </a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  <nav class="nav" id="nav">
+   <a href="#naprawy">Naprawy</a>
+   <a href="#marki">Marki</a>
+   <a href="#dojazd">Dojazd i wysyłka</a>
+   <a href="#galeria">Galeria</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="tel" href="tel:+48502903110"><svg width="18" height="18" aria-hidden="true"><use href="#tel"/></svg>502 903 110</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <picture>
+  <source media="(max-width: 699px)" type="image/webp" srcset="img/hero-m-480.webp 480w, img/hero-m-720.webp 720w, img/hero-m-1080.webp 1080w" sizes="max(100vw, 50vh)">
+  <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" sizes="max(100vw, 133vh)" width="1920" height="1441" alt="Zielona ładowarka teleskopowa Merlo" fetchpriority="high">
+ </picture>
+ <div class="hero-in">
+  <div class="hero-tresc">
+   <p class="miejsce"><span class="diody" aria-hidden="true"><i></i><i></i><i></i></span>Mrągowo i dojazd w całej Polsce</p>
+   <h1>Naprawa sterowników ładowarek i wózków widłowych</h1>
+   <p class="lead">Maszyna z napędem hydrostatycznym nie chce jechać? Regeneruję sterowniki jazdy, joysticki i instalacje elektryczne. Gwarancja na sterownik 2 lata.</p>
+   <div class="cta">
+    <a class="btn btn-led" href="tel:+48502903110"><svg aria-hidden="true"><use href="#tel"/></svg>Zadzwoń: 502 903 110</a>
+    <a class="btn btn-obrys" href="#dojazd"><svg aria-hidden="true"><use href="#paczka"/></svg>Wyślij sterownik do naprawy</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="pasek">
+ <ul class="wrap">
+  <li>Gwarancja na sterownik 2 lata</li>
+  <li>Serwis dożywotni</li>
+  <li>Dojazd 1 zł/km w całej Polsce</li>
+  <li>Wysyłka także za granicę</li>
+ </ul>
+</div>
+
+<section class="sek" id="naprawy">
+ <div class="wrap">
+  <h2>Co naprawiam</h2>
+  <p class="wstep">Układami sterowania zajmuję się od 10 lat. Naprawiam u klienta i u siebie na hali, zawsze na podzespołach najwyższej jakości, żeby maszyna pracowała długo i bez awarii.</p>
+  <div class="naprawy">
+   <article class="naprawa">
+    <img src="img/sterownik-480.webp" srcset="img/sterownik-480.webp 480w, img/sterownik-960.webp 960w" sizes="(max-width:699px) 100vw, 200px" width="480" height="360" loading="lazy" alt="Sterownik napędu hydrostatycznego przed regeneracją">
+    <div><h3>Sterowniki jazdy</h3><p>Ładowarki i wózki widłowe z napędem hydrostatycznym, w których problem z jazdą wynika z niedziałającego sterownika. Regeneracja z gwarancją 2 lata i dożywotnim serwisem.</p></div>
+   </article>
+   <article class="naprawa">
+    <img src="img/kabina-480.webp" srcset="img/kabina-480.webp 480w, img/kabina-960.webp 960w" sizes="(max-width:699px) 100vw, 200px" width="480" height="640" loading="lazy" alt="Kabina ładowarki Merlo z joystickiem i panelem">
+    <div><h3>Joysticki proporcjonalne</h3><p>Naprawa joysticków w maszynach Bobcat, Sambron, Matbro, Massey Ferguson i John Deere.</p></div>
+   </article>
+   <article class="naprawa">
+    <img src="img/instalacja-480.webp" srcset="img/instalacja-480.webp 480w, img/instalacja-960.webp 960w" sizes="(max-width:699px) 100vw, 200px" width="480" height="270" loading="lazy" alt="Przewody instalacji elektrycznej pod maszyną">
+    <div><h3>Instalacje elektryczne</h3><p>Odbudowa i przywrócenie instalacji do oryginału po spaleniu albo nieudanych przeróbkach.</p></div>
+   </article>
+   <article class="naprawa">
+    <img src="img/kierunki-480.webp" srcset="img/kierunki-480.webp 480w, img/kierunki-960.webp 960w" sizes="(max-width:699px) 100vw, 200px" width="480" height="360" loading="lazy" alt="Elektrozawory kierunku jazdy do przodu i do tyłu">
+    <div><h3>Nowe instalacje i diagnostyka</h3><p>Mogę zbudować całą nową instalację do sterowania cewkami proporcjonalnymi rozdzielacza hydraulicznego. Szybka diagnoza, zanim cokolwiek wymienimy.</p></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="sek szara" id="marki">
+ <div class="wrap">
+  <h2>Sterowniki regenerowałem już w maszynach</h2>
+  <ul class="marki">
+   <li><span>1</span>Merlo</li><li><span>2</span>Bobcat</li><li><span>3</span>Sambron</li><li><span>4</span>Massey Ferguson</li><li><span>5</span>Kramer</li><li><span>6</span>Paus</li><li><span>7</span>Matbro</li><li><span>8</span>Weidemann</li><li><span>9</span>Claas</li><li><span>10</span>Atlas</li><li><span>11</span>Clark</li><li><span>12</span>JCB</li><li><span>13</span>Job</li><li><span>14</span>Faresin</li><li><span>15</span>Renault</li><li><span>16</span>Landini</li><li><span>17</span>Cat</li>
+  </ul>
+  <p class="marki-dop">Ładowarki, wózki widłowe i ciągniki z napędem hydrostatycznym, także innych marek. Nie ma Pana maszyny na liście? Proszę zadzwonić i podać model.</p>
+ </div>
+</section>
+
+<section class="sek ciemna" id="dojazd">
+ <div class="wrap drogi">
+  <figure>
+   <img src="img/laweta-960.webp" srcset="img/laweta-480.webp 480w, img/laweta-960.webp 960w" sizes="(max-width:980px) 100vw, 560px" width="960" height="720" loading="lazy" alt="Ładowarka Merlo na lawecie przed naprawą">
+   <figcaption>Naprawy u klienta i na mojej hali.</figcaption>
+  </figure>
+  <div>
+   <h2>Przyjadę do maszyny albo naprawię u siebie</h2>
+   <ol class="kroki">
+    <li><span class="pin">1</span><div><h3>Przyjeżdżam z gotowym sterownikiem</h3><p>Do maszyny przyjeżdżam ze zregenerowanym sterownikiem, a uszkodzony zabieram do naprawy. Zawsze wożę czujniki obrotów i potencjometr pedału sprzęgła i hamulca, bo nie zawsze winny jest moduł. Dojazd 1 zł/km, cała Polska.</p></div></li>
+    <li><span class="pin">2</span><div><h3>Wysyłka sterownika</h3><p>Sterownik można przysłać kurierem, także z zagranicy. Adres do wysyłki:</p><span class="adres">Mariusz Grochowski<br>Nowy Probark 13, 11-700 Mrągowo</span></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="galeria">
+ <div class="wrap">
+  <h2>Z warsztatu i z wyjazdów</h2>
+  <div class="rail" tabindex="0" aria-label="Galeria zdjęć z napraw">
+   <img src="img/merlo-bok-960.webp" width="960" height="432" loading="lazy" alt="Ładowarka teleskopowa Merlo na placu">
+   <img src="img/sterownik-960.webp" width="960" height="720" loading="lazy" alt="Sterownik z oznaczeniem S">
+   <img src="img/skrzynka-960.webp" width="960" height="1280" loading="lazy" alt="Skrzynka bezpieczników w maszynie">
+   <img src="img/merlo-przod-960.webp" width="960" height="432" loading="lazy" alt="Ładowarka Merlo od przodu">
+   <img src="img/silnik-960.webp" width="900" height="2000" loading="lazy" alt="Komora silnika i napędu ładowarki">
+   <img src="img/zlacze-960.webp" width="960" height="432" loading="lazy" alt="Sterownik zamontowany w maszynie">
+   <img src="img/merlo-tyl-960.webp" width="960" height="432" loading="lazy" alt="Ładowarka Merlo od tyłu">
+  </div>
+  <p class="przesun"><span class="diody" aria-hidden="true"><i></i><i></i><i></i></span>Przesuń palcem lub myszą</p>
+ </div>
+</section>
+
+<section class="sek szara" id="uslugi">
+ <div class="wrap uslugi">
+  <div>
+   <h2>Dodatkowe usługi</h2>
+   <p class="wstep">Przy okazji naprawy albo osobno, na miejscu w Nowym Probarku.</p>
+  </div>
+  <ul class="lista">
+   <li><b>Wulkanizacja</b><span>Wymiana opon w samochodach osobowych, ciężarowych, rolniczych i budowlanych.</span></li>
+   <li><b>Wymiana oleju</b><span>Wymiana oleju w maszynie lub pojeździe.</span></li>
+   <li><b>Wymiana klocków</b><span>Klocki hamulcowe.</span></li>
+   <li><b>Drobne naprawy</b><span>Mniejsze usterki mechaniczne i elektryczne.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="sek" id="kontakt">
+ <div class="wrap kontakt">
+  <div>
+   <h2>Opisz usterkę, podaj model maszyny</h2>
+   <p class="wstep">Najszybciej telefonicznie. Można też napisać, co się dzieje z maszyną, a odezwę się z diagnozą i terminem.</p>
+   <div class="dane">
+    <a class="duzy" href="tel:+48502903110"><small>Telefon</small><strong>502 903 110</strong></a>
+    <a href="mailto:mariuszgrochowski3@wp.pl"><small>E-mail</small><strong>mariuszgrochowski3@wp.pl</strong></a>
+    <div><small>Adres do wysyłki</small><strong>Nowy Probark 13, 11-700 Mrągowo</strong></div>
+   </div>
+   <div class="mapa" id="map" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2354.0878712938184!2d21.368346499999998!3d53.841300999999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46e21993fa342ac3%3A0xc63b6324bf6b783e!2sNowy%20Probark%2013%2C%2011-700%20Mr%C4%85gowo!5e0!3m2!1spl!2spl!4v1733745790769!5m2!1spl!2spl"></div>
+  </div>
+  <form id="form" novalidate>
+   <label>Imię i nazwisko lub firma<input name="imie" autocomplete="name"></label>
+   <label>Telefon<input name="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+   <label>Maszyna i model<input name="maszyna" placeholder="np. Merlo P28.7"></label>
+   <label>Co się dzieje z maszyną?<textarea name="opis"></textarea></label>
+   <label class="zgoda"><input type="checkbox" name="zgoda">Zgadzam się na kontakt w sprawie zapytania. Szczegóły w polityce prywatności.</label>
+   <button class="btn btn-ciemny" type="submit">Wyślij zapytanie</button>
+   <p class="msg" id="form-msg" hidden>To podgląd strony, formularz zacznie wysyłać wiadomości po wdrożeniu.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="stopka">
+   <div>
+    <svg width="120" height="34" aria-hidden="true" style="color:#fff;margin-bottom:14px"><use href="#znak"/></svg>
+    <p>Susmic Mariusz Grochowski<br>Naprawa sterowników maszyn budowlanych i rolniczych</p>
+   </div>
+   <div>
+    <h3>Kontakt</h3>
+    <p><a href="tel:+48502903110">502 903 110</a></p>
+    <p><a href="mailto:mariuszgrochowski3@wp.pl">mariuszgrochowski3@wp.pl</a></p>
+   </div>
+   <div>
+    <h3>Wysyłka</h3>
+    <p>Nowy Probark 13<br>11-700 Mrągowo</p>
+   </div>
+  </div>
+  <div class="dol">
+   <span>© 2026 Susmic Mariusz Grochowski. Zdjęcie pierwszego ekranu: GT1976, CC BY-SA 4.0, Wikimedia Commons.</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=susmic.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<div class="dock" id="dock" aria-hidden="true">
+ <a class="btn btn-led" href="tel:+48502903110" tabindex="-1"><svg aria-hidden="true"><use href="#tel"/></svg>Zadzwoń</a>
+ <a class="btn btn-obrys" href="mailto:mariuszgrochowski3@wp.pl" tabindex="-1"><svg aria-hidden="true"><use href="#mail"/></svg>Napisz</a>
+</div>
+
+<script>
+(function(){
+ var t=document.getElementById('top'),b=document.querySelector('.burger'),n=document.getElementById('nav');
+ function s(){t.classList.toggle('solid',window.scrollY>40||n.classList.contains('open'))}
+ window.addEventListener('scroll',s,{passive:true});s();
+ b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';s()});
+ n.addEventListener('click',function(e){if(e.target.closest('a')&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');document.body.style.overflow='';s()}});
+ document.querySelectorAll('.rail').forEach(function(c){var down=false,sx=0,sl=0;
+  c.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||c.scrollWidth<=c.clientWidth)return;down=true;sx=e.clientX;sl=c.scrollLeft;c.style.scrollSnapType='none';e.preventDefault()});
+  window.addEventListener('pointermove',function(e){if(down)c.scrollLeft=sl-(e.clientX-sx)});
+  window.addEventListener('pointerup',function(){if(down){down=false;c.style.scrollSnapType=''}});
+ });
+ document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-msg').hidden=false});
+ var d=document.getElementById('dock'),cta=document.querySelector('.hero .cta');
+ if('IntersectionObserver' in window){
+  new IntersectionObserver(function(es){var on=!es[0].isIntersecting&&es[0].boundingClientRect.top<0;d.classList.toggle('on',on);d.setAttribute('aria-hidden',!on);d.querySelectorAll('a').forEach(function(a){a.tabIndex=on?0:-1})}).observe(cta);
+  var m=document.getElementById('map');
+  var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){var f=document.createElement('iframe');f.src=m.dataset.src;f.title='Mapa: Nowy Probark 13, Mrągowo';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';m.appendChild(f);io.disconnect()}},{rootMargin:'300px'});io.observe(m);
+ }
+})();
+</script>
+</body>
+</html>
